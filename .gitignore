@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+
+# Models and media
+*.pt
+*.pth
+*.onnx
+*.zip
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Host runtime output
+host_app/models/*
+!host_app/models/.gitkeep
+
+# FPGA generated artifacts
+*.bit
+*.bin
+*.dcp
+*.pb
+*.jou
+*.log
+*.wdb
+*.wcfg
+
+fpga/42_ov5640_udp_pc/prj/.Xil/
+fpga/42_ov5640_udp_pc/prj/*.cache/
+fpga/42_ov5640_udp_pc/prj/*.gen/
+fpga/42_ov5640_udp_pc/prj/*.hw/
+fpga/42_ov5640_udp_pc/prj/*.ip_user_files/
+fpga/42_ov5640_udp_pc/prj/*.runs/
+fpga/42_ov5640_udp_pc/prj/*.sim/
+
